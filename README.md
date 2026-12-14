@@ -2,7 +2,7 @@
 
 - `workspace.dsl` — модель і подання (Structurizr DSL)
 - `docs/adr/` — архітектурні рішення ADR-01…ADR-04
-- `diagrams/` — зображення подань (Context, Containers, Components, UC15, Deployment)
+- `diagrams/` — PNG-експорт подань зі Structurizr разом із легендою (Context, Containers, Components, UC15, Deployment)
 
 ## Перегляд і експорт у Structurizr local
 
@@ -18,3 +18,8 @@ docker run -it --rm -v "$(pwd)":/usr/local/structurizr structurizr/structurizr v
 
 Точні параметри команд `validate` і `export` звірте з https://docs.structurizr.com/local та https://docs.structurizr.com/export.
 PNG/SVG зручно зберегти з браузера (кнопка експорту на кожному поданні) у каталог `diagrams/`.
+
+
+## Як отримано зображення
+
+Модель розібрано й відрендерено в Structurizr (вебредактор https://playground.structurizr.com, світла тема, автоматичне компонування); кожне подання експортовано в PNG, під діаграмою додано легенду (key) цього ж подання.

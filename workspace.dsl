@@ -179,6 +179,10 @@ workspace "TableQuest" "Модель C4 системи організації к
                 background #85bbf0
                 color #000000
             }
+            element "Deployment Node" {
+                background #ffffff
+                color #000000
+            }
             element "Infrastructure Node" {
                 background #e5e5e5
                 color #000000
